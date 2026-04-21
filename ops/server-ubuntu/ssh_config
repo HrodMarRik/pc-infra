@@ -1,0 +1,9 @@
+Host vps-site
+  HostName vps-site.example.com
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519
+
+Host vps-tools
+  HostName vps-tools.example.com
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519

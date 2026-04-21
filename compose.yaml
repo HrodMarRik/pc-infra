@@ -1,0 +1,21 @@
+services:
+  openvpn:
+    image: kylemanna/openvpn:2.6
+    container_name: pcinfra_openvpn
+    restart: unless-stopped
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - "${OPENVPN_UDP_PORT}:1194/udp"
+    volumes:
+      - ./vpn/openvpn-data:/etc/openvpn
+
+  home-assistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: pcinfra_home_assistant
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      - TZ=${TZ}
+    volumes:
+      - ./homeassistant/config:/config

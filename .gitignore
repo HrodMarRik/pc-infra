@@ -1,0 +1,9 @@
+.env
+vpn/openvpn-data/pki/
+vpn/openvpn-data/ipp.txt
+vpn/openvpn-data/openvpn-status.log
+homeassistant/config/.storage/
+homeassistant/config/secrets.yaml
+homeassistant/config/*.db
+homeassistant/config/*.db-shm
+homeassistant/config/*.db-wal

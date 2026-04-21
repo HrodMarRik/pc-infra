@@ -1,0 +1,22 @@
+Host home-server
+  HostName 192.168.1.10
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519
+  ServerAliveInterval 30
+  ServerAliveCountMax 3
+
+Host home-tower-win
+  HostName 192.168.1.11
+  User ivr
+  ServerAliveInterval 30
+  ServerAliveCountMax 3
+
+Host vps-site
+  HostName vps-site.example.com
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519
+
+Host vps-tools
+  HostName vps-tools.example.com
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519
